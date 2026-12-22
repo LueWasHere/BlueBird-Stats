@@ -1,0 +1,14 @@
+/cache/
+/logs/
+/.deps/
+/private/
+/publication/
+__pycache__/
+*.env
+.env*
+*.sqlite*
+*.db
+*.pem
+*.key
+*.log
+.venv/

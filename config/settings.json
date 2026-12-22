@@ -1,0 +1,104 @@
+{
+  "repos": {
+    "LueWasHere/BlueBird": [
+      "master",
+      "dev",
+      "main"
+    ]
+  },
+  "refresh": 300,
+  "retry": 60,
+  "timeout": 25,
+  "diskMiB": 256,
+  "sourceMiB": 64,
+  "maxFiles": 12000,
+  "languages": {
+    "BlueBird": [
+      "#2385ff",
+      ".bb"
+    ],
+    "C": [
+      "#555555",
+      ".c",
+      ".h"
+    ],
+    "Python": [
+      "#3572a5",
+      ".py"
+    ],
+    "Shell": [
+      "#89b64b",
+      ".sh",
+      ".bash"
+    ],
+    "Makefile": [
+      "#427819",
+      "makefile",
+      "gnumakefile",
+      ".mk"
+    ],
+    "C++": [
+      "#f34b7d",
+      ".cc",
+      ".cpp",
+      ".cxx",
+      ".hpp"
+    ],
+    "Rust": [
+      "#dea584",
+      ".rs"
+    ],
+    "JavaScript": [
+      "#f1e05a",
+      ".js",
+      ".mjs",
+      ".jsx"
+    ],
+    "TypeScript": [
+      "#3178c6",
+      ".ts",
+      ".tsx"
+    ],
+    "Go": [
+      "#00add8",
+      ".go"
+    ],
+    "Java": [
+      "#b07219",
+      ".java"
+    ],
+    "Ruby": [
+      "#701516",
+      ".rb"
+    ],
+    "HTML": [
+      "#e34c26",
+      ".html"
+    ],
+    "CSS": [
+      "#663399",
+      ".css"
+    ],
+    "C#": [
+      "#178600",
+      ".cs"
+    ],
+    "Lua": [
+      "#000080",
+      ".lua"
+    ],
+    "Assembly": [
+      "#6e4c13",
+      ".asm",
+      ".s"
+    ]
+  },
+  "public": {
+    "LueWasHere/BlueBird": [
+      "master"
+    ]
+  },
+  "clientRPM": 120,
+  "globalRPM": 1200,
+  "packMiB": 24
+}

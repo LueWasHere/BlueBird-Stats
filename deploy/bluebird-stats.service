@@ -1,0 +1,35 @@
+[Unit]
+Description=BlueBird repository language statistics
+RequiresMountsFor=/mnt/storage
+BindsTo=mnt-storage.mount
+After=mnt-storage.mount network.target
+ConditionPathIsMountPoint=/mnt/storage
+
+[Service]
+User=bluebird-stats
+Group=bluebird-stats
+WorkingDirectory=/mnt/storage/BlueBird-Stats
+EnvironmentFile=/mnt/storage/BlueBird-Stats/config/service.env
+ExecStartPre=/usr/bin/mountpoint -q /mnt/storage
+ExecStart=/usr/bin/python3 -I -S -B /mnt/storage/BlueBird-Stats/stats.py
+Restart=on-failure
+RestartSec=10
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/mnt/storage/BlueBird-Stats/cache /mnt/storage/BlueBird-Stats/logs
+NoNewPrivileges=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+CapabilityBoundingSet=
+UMask=0027
+MemoryMax=512M
+CPUQuota=100%
+TasksMax=48
+LimitFSIZE=32M
+StandardOutput=null
+StandardError=append:/mnt/storage/BlueBird-Stats/logs/errors.log
+
+[Install]
+WantedBy=multi-user.target
