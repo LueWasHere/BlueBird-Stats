@@ -110,3 +110,7 @@ streamed GitHub commit archives or verify same-commit reuse. The independent
 counter targets the published repository layout and must be reviewed when file
 types or exclusion rules change. Smoke tests assume the shipped allowlist,
 an HTTPS public base URL, and the standard Cloudflare proxy headers.
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), shared with [BlueBird](https://github.com/LueWasHere/BlueBird).
